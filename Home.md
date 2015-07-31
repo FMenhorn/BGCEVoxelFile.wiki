@@ -8,7 +8,7 @@ Steps:
 Save `InputReader.cpp`
 
 3. Open terminal in root and type
-     $ g++ -g -o InputReader InputReader.cpp
-     $ ./InputReader
+       $ g++ -g -o InputReader InputReader.cpp
+       $ ./InputReader
 
 4. Open the VTK file with Paraview and visualize.
